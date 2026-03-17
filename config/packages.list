@@ -1,0 +1,111 @@
+# PandaOS Package List
+# Base system and kernel
+ubuntu-minimal
+ubuntu-standard
+linux-generic
+linux-headers-generic
+linux-firmware
+live-boot
+
+# System utilities
+systemd
+dbus
+udev
+sudo
+bash
+coreutils
+util-linux
+
+# Live system
+casper
+lupin-casper
+discover
+laptop-detect
+os-prober
+
+# Installer
+ubiquity
+ubiquity-frontend-kde
+ubiquity-casper
+ubiquity-slideshow-ubuntu
+
+# KDE Plasma Desktop Environment
+kde-standard
+plasma-desktop
+plasma-workspace
+plasma-nm
+plasma-pa
+powerdevil
+kscreen
+sddm
+sddm-theme-breeze
+
+# KDE Applications
+dolphin
+konsole
+kate
+ark
+gwenview
+okular
+spectacle
+kcalc
+
+# Latte Dock
+latte-dock
+
+# File management
+kde-config-sddm
+kde-config-gtk-style
+kde-config-gtk-style-preview
+
+# Plymouth boot splash
+plymouth
+plymouth-themes
+plymouth-theme-spinner
+
+# Network
+network-manager
+
+# Graphics and display
+xorg
+xserver-xorg
+xserver-xorg-video-all
+mesa-utils
+
+# Web browser
+firefox
+
+# Fonts
+fonts-noto
+fonts-liberation
+fonts-dejavu-core
+
+# Audio
+pulseaudio
+pulseaudio-utils
+
+# GTK compatibility
+gtk2-engines-murrine
+gtk2-engines-pixbuf
+
+# Themes and appearance
+breeze
+breeze-gtk-theme
+breeze-icon-theme
+breeze-cursor-theme
+
+# System tools
+software-properties-common
+apt-transport-https
+ca-certificates
+curl
+wget
+git
+
+# Bluetooth
+bluez
+bluedevil
+
+# Printing
+cups
+print-manager

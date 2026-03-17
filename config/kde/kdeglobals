@@ -1,0 +1,16 @@
+[General]
+ColorScheme=WhiteSurDark
+Name=WhiteSur-dark
+widgetStyle=kvantum
+
+[Icons]
+Theme=WhiteSur
+
+[KDE]
+LookAndFeelPackage=com.github.vinceliuice.WhiteSur-dark
+SingleClick=false
+widgetStyle=kvantum
+
+[Toolbar style]
+ToolButtonStyle=TextBesideIcon
+ToolButtonStyleOtherToolbars=TextBesideIcon
